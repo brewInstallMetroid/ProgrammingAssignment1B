@@ -47,6 +47,10 @@ public class LibraryMain {
 					choice = 4;
 					choiceString = "You Chose: EXIT";
 					break;
+				case 5:
+					choice = 5;
+					choiceString = "You Chose: Search Catalogue by Name";
+					break;
 				default:
 					choice = 4;
 					choiceString = "INVALID CHOICE - EXITING...";
